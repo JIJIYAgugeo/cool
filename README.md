@@ -1,6 +1,6 @@
 # Cool Calculator
 
-A simple Python calculator with basic arithmatic operations.
+A simple Python calculator with basic arithmetic operations.
 
 ## Features
 
@@ -21,7 +21,7 @@ print(calc.multiply(3, 7))  # 21
 print(calc.divide(15, 3))   # 5.0
 ```
 
-## Instalation
+## Installation
 
 ```bash
 git clone https://github.com/JIJIYAgugeo/cool.git
@@ -31,4 +31,4 @@ python calculator.py
 
 ## Contributing
 
-Pull requests are wellcome!
+Pull requests are welcome!
